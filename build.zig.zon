@@ -1,0 +1,21 @@
+.{
+    .name = .brozig,
+    .version = "0.1.0",
+    .fingerprint = 0x2a26929b82be8dae,
+    .minimum_zig_version = "0.15.2",
+    .paths = .{
+        "LICENSE",
+        "README.md",
+        "CONTRIBUTING.md",
+        "CODE_OF_CONDUCT.md",
+        "build.zig",
+        "build.zig.zon",
+        "src",
+        "examples",
+        "tests",
+        "bun",
+        "playwright",
+        "webview2-sidecar",
+        "package.json",
+    },
+}
